@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20T17:22:20Z",
+  "updated_at": "2026-12-21T21:07:03Z",
   "contact_configured": true,
   "price": {
-    "value": 141.22,
-    "as_of": "2026-12-18",
+    "value": 141.44,
+    "as_of": "2026-12-21",
     "source": "Yahoo Finance",
     "url": "https://finance.yahoo.com/quote/NVDA"
   },
